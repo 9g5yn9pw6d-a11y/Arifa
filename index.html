@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Arifa ❤️</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Arial', sans-serif;
+        overflow: hidden;
+    }
+
+    .page {
+        width: 100vw;
+        height: 100vh;
+        display: none;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .active {
+        display: flex;
+    }
+
+    button {
+        margin-top: 20px;
+        padding: 10px 20px;
+        border: none;
+        background: #ff4d6d;
+        color: white;
+        font-size: 16px;
+        border-radius: 20px;
+        cursor: pointer;
+    }
+
+    /* Page styles */
+    #page1 {
+        background: #fff5f7;
+    }
+
+    #page2 {
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        color: white;
+    }
+
+    #page3 {
+        background: #ffe4ec;
+    }
+
+    .box {
+        max-width: 400px;
+        font-size: 18px;
+        line-height: 1.6;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Page 1 -->
+<div id="page1" class="page active">
+    <div class="box">
+        <h2>I'm Sorry, Arifa 💔</h2>
+        <p>
+            Arifa, I know I made mistakes and hurt you.  
+            I didn’t mean to, but I truly regret it.  
+            You mean a lot to me and I really don’t want to lose you.  
+            Please forgive me… 🥺
+        </p>
+        <button onclick="nextPage()">Next ➜</button>
+    </div>
+</div>
+
+<!-- Page 2 -->
+<div id="page2" class="page">
+    <div class="box">
+        <h2>About You 💖</h2>
+        <p>
+            You have the most beautiful smile that can change my mood instantly. <br><br>
+            Your eyes… they hold a calmness I can’t explain. <br><br>
+            Your hair looks perfect in every way, effortlessly beautiful. <br><br>
+            And your personality? That’s what makes you truly special.
+        </p>
+        <button onclick="nextPage()">Next ➜</button>
+    </div>
+</div>
+
+<!-- Page 3 -->
+<div id="page3" class="page">
+    <div class="box">
+        <h2>One Last Thing ❤️</h2>
+        <p>
+            You are my favorite person…  
+            my princess 👑  
+            and someone I never want to lose.
+        </p>
+    </div>
+</div>
+
+<script>
+    let currentPage = 1;
+
+    function nextPage() {
+        document.getElementById("page" + currentPage).classList.remove("active");
+        currentPage++;
+        document.getElementById("page" + currentPage).classList.add("active");
+    }
+</script>
+
+</body>
+</html>
